@@ -1,0 +1,13 @@
+Welcome to the kafkaServer wiki!
+
+Scripts to run the project:
+'''
+zookeeper-server-start kafka_2.13-3.9.0/config/zookeeper.properties
+kafka-server-start kafka_2.13-3.9.0/config/server.properties
+
+# optional: create a topic
+kafka-topics --create --topic testing_data --bootstrap-server localhost:9092 --partitions 1 --replication-factor 1
+
+python producer.py
+python consumer.py
+'''
