@@ -15,3 +15,8 @@ kafka-topics --create --topic testing_data --bootstrap-server localhost:9092 --p
 python producer.py
 python consumer.py
 ```
+
+Run tests (uncomment the last line)
+```
+python unit_tests/test_forest_random_points.py
+```
